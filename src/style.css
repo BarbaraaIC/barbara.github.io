@@ -2,38 +2,43 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+  padding-top: 90px; /* evita que el contenido quede tapado */
 }
 
-/* NAVBAR */
 .navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0.95;
   background: #2e717d;
-  padding: 15px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding: 15px 20px; /* espacio general */
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
+  z-index: 1000;
+}
+
+.logo {
+  margin-left: 15px; /* controla el espacio del logo */
+  height: 60px;
+  width: auto;
+  object-fit: contain;
 }
 
 .navbar ul {
   list-style: none;
   display: flex;
-  justify-content: flex-end;
   gap: 24px;
+  margin-right: 40px; /* controla el espacio del menú */
   padding: 0;
-  margin: 0;
 }
 
 .navbar a {
   color: #ffffff;
   text-decoration: none;
   font-weight: 600;
-}
-
-.navbar .logo {
-  height: 60px;
-  width: auto;
-  object-fit: contain;
-  margin: 0;
 }
 
 /* HEADER */
