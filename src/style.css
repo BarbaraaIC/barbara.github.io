@@ -379,30 +379,37 @@ footer {
 }
 
 .footer-section h3 {
-  color: white;
+  color: #fff;
   margin-bottom: 15px;
   font-size: 18px;
+  border-bottom: 2px solid rgba(255,255,255,0.3);
+  padding-bottom: 8px;
 }
 
-.footer-section p {
-  color: white;
+.footer-section p,
+.footer-section li {
+  color: #ddd;
   margin: 8px 0;
   font-size: 14px;
   text-align: left;
   line-height: 1.6;
 }
 
-.footer-bottom {
-  text-align: center;
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
-  padding-top: 20px;
+.footer-section ul {
+  list-style: none;
+  padding: 0;
 }
 
-.footer-bottom p {
-  color: white;
-  margin: 0;
-  font-size: 14px;
+.footer-section li::before {
+  content: "✔";
+  margin-right: 8px;
+  color: #f1f1f1;
+}
+.footer-bottom {
   text-align: center;
+  padding: 20px;
+  color: #ddd;
+  font-size: 12px;
 }
 
 /* ESPECIALIDADES */
@@ -576,38 +583,5 @@ footer {
   }
 }
 
-/* CONVENIOS Y PAGOS */
-.convenios-pagos {
-  display: flex;
-  justify-content: space-around;
-  background: linear-gradient(to right, #f9f9f9, #eaf4ff);
-  padding: 40px 20px;
-  text-align: left;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}
-
-.convenios-pagos h3 {
-  color: #0077b6;
-  font-family: 'Poppins', sans-serif;
-  margin-bottom: 10px;
-  text-transform: uppercase;
-}
-
-.convenios-pagos ul {
-  list-style: none;
-  padding: 0;
-}
-
-.convenios-pagos li {
-  font-size: 16px;
-  color: #333;
-  margin-bottom: 8px;
-  transition: color 0.3s ease;
-}
-
-.convenios-pagos li:hover {
-  color: #0077b6;
-}
 
 
