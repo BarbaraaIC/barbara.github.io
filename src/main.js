@@ -3,30 +3,22 @@ import './style.css'
 // CARRUSEL
 let index = 0;
 
-const slides = document.querySelectorAll(".slide");
-const btnNext = document.querySelector(".next");
-const btnPrev = document.querySelector(".prev");
+function initCarousel() {
+  const slides = document.querySelectorAll(".slide");
 
-// siguiente
-btnNext.addEventListener("click", function() {
-  slides[index].classList.remove("active");
-  index = index + 1;
-
-  if (index >= slides.length) {
-    index = 0;
+  if (!slides.length) {
+    return;
   }
 
-  slides[index].classList.add("active");
-});
+  slides.forEach((slide, i) => {
+    slide.classList.toggle("active", i === 0);
+  });
 
-// anterior
-btnPrev.addEventListener("click", function() {
-  slides[index].classList.remove("active");
-  index = index - 1;
+  setInterval(() => {
+    slides[index].classList.remove("active");
+    index = (index + 1) % slides.length;
+    slides[index].classList.add("active");
+  }, 3000); // Cambia cada 3 segundos
+}
 
-  if (index < 0) {
-    index = slides.length - 1;
-  }
-
-  slides[index].classList.add("active");
-});
+document.addEventListener("DOMContentLoaded", initCarousel);

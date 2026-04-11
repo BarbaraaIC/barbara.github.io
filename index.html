@@ -9,19 +9,24 @@
 <body>
 
 <nav class="navbar">
+  <img src="/assets/logokinexcenter.jpg" alt="KinexCenter Logo" class="logo">
   <ul>
     <li><a href="#">Inicio</a></li>
-    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Tratamientos</a></li>
     <li><a href="#">Contacto</a></li>
     <li><a href="#">Iniciar sesión</a></li>
   </ul>
 </nav>
 
 <header>
-  <h1>KinexCenter</h1>
-  <p class="about-text">Centro de bienestar y estetica</p>
-
-  <button id="btn">Reservar hora</button>
+  <div class="header-hero">
+    <img class="header-banner" src="/assets/imagenfondopng.png" alt="Banner">
+    <div class="hero-overlay">
+      <h1>KinexCenter</h1>
+      <p class="about-text">Centro de bienestar y estética</p>
+      <button id="btn">Reservar hora</button>
+    </div>
+  </div>
 </header>
 
 <section class="about">
@@ -48,25 +53,22 @@
   <div class="porque">
     <h2>¿Por qué elegirnos?</h2>
     <ul class="lista-ticks">
-      <li>✔ Atención personalizada</li>
-      <li>✔ Profesionales certificados</li>
-      <li>✔ Tecnología moderna</li>
-      <li>✔ Tratamientos efectivos</li>
-      <li>✔ Ambiente cómodo y seguro</li>
-      <li>✔ Enfoque integral en tu bienestar</li>
+      <li>Atención personalizada</li>
+      <li>Profesionales certificados</li>
+      <li>Tecnología moderna</li>
+      <li>Tratamientos efectivos</li>
+      <li>Ambiente cómodo y seguro</li>
+      <li>Enfoque integral en tu bienestar</li>
     </ul>
   </div>
 
   <!-- DERECHA -->
-  <div class="carrusel">
-    <div class="slides">
-      <img src="./assets/tratamientobelleza.png" class="slide active">
-      <img src="./assets/tratamientorelaja.jpg" class="slide">
-      <img src="./assets/bellezafacial.jpg" class="slide">
-    </div>
-
-    <button class="prev">⟨</button>
-    <button class="next">⟩</button>
+  <div class="aparicion-imagenes">
+    <img src="./assets/tratamientobelleza.png" alt="Tratamiento de belleza" class="slide">
+    <img src="./assets/tratamientorelaja.jpg" alt="Tratamiento relajante" class="slide">
+    <img src="./assets/bellezafacial.jpg" alt="Belleza facial" class="slide">
+    <img src="./assets/depilacion.png" alt="Depilación" class="slide">
+    <img src="./assets/personarehabilitacionpng.png" alt="Rehabilitación" class="slide">
   </div>
 
 </section>
@@ -90,6 +92,56 @@
     </div>
   </div>
 </section>
+
+<section class="clientes">
+  <div class="clientes-container">
+    <div class="clientes-text">
+      <span>Nuestros clientes</span>
+      <h2>Experiencias que hablan por nosotros</h2>
+      <p>Clientes satisfechos que encontraron bienestar, confianza y resultados reales con nuestros tratamientos personalizados.</p>
+    </div>
+    <div class="clientes-carousel">
+      <div class="carousel-track">
+        <article class="testimonial-card">
+          <img src="./assets/tratamientobelleza.png" alt="Cliente satisfecho">
+          <p>“La atención fue excelente y los resultados se notaron rápido. Me sentí en buenas manos desde el primer día.”</p>
+        </article>
+        <article class="testimonial-card">
+          <img src="./assets/tratamientorelaja.jpg" alt="Cliente relajado">
+          <p>“El equipo es muy profesional y el ambiente es muy cómodo. Recomiendo sus servicios 100%.”</p>
+        </article>
+        <article class="testimonial-card">
+          <img src="./assets/bellezafacial.jpg" alt="Cliente feliz">
+          <p>“Viví una experiencia de relajación completa. La reserva fue fácil y el tratamiento muy personalizado.”</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="convenios-pagos">
+  <div class="convenios-pagos-container">
+    <div class="convenios">
+      <h3>Nuestros convenios</h3>
+      <ul>
+        <li>Fonasa</li>
+        <li>Isapre</li>
+        <li>Particular</li>
+      </ul>
+    </div>
+    <div class="pagos">
+      <h3>Nuestros medios de pago</h3>
+      <ul>
+        <li>Efectivo</li>
+        <li>Débito</li>
+        <li>Crédito</li>
+        <li>Transferencia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
 
 <footer>
   <div class="footer-container">
